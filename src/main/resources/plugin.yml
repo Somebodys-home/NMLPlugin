@@ -1,0 +1,6 @@
+name: NMLPlugin
+version: '${version}'
+
+main: io.github.NoOne.nMLPlugin.NMLPlugin
+api-version: '26.3'
+load: POSTWORLD
